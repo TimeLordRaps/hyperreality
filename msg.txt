@@ -1,0 +1,21 @@
+Make the kind taxonomy canonical here, answering Q4
+
+The user-declared architecture (2026-10-22) moves the reality-kind declarations
+out of hyperethics and into hyperreality. This field is now the canonical home
+of the taxonomy; Q4 in FIELD_SPEC.md is answered rather than left open.
+
+What moves is the taxonomy. What stays in hyperethics is ax-thought-is-areal,
+the axiom saying a thought's reality is an areality, because that axiom is about
+thought and thought is hyperethics' subject. The axiom names one kind of the
+taxonomy; it does not restate the taxonomy.
+
+The move is a citation and not an import. Hyperethics declares
+dependencies = [] and imports no field, so it cannot import this one. It cites
+this module by name and by the kind names declared here -- the same discipline
+hyperlogic uses to cite hypermath. No transport through metamathethicology is
+needed, because the axiom does not restate what it cites.
+
+The six declared kinds are unchanged, including oreality and the proposed
+hypergeometric-reality. Hyperethics needs the four its own axioms name.
+
+Gates: 13 unittest PASS.

@@ -5,6 +5,19 @@ are kept apart: classification (is-a) and containment (is-in). It does not
 rank kinds, does not alias one kind name to another, does not decide whether
 containment runs from sempiternality to reality or the other way, and does not
 define observability (that is Hyperspace's subject).
+
+**This module is the canonical home of the kind taxonomy.** The four kinds
+`base-reality`, `areality`, `surreality` and `preality` were declared in
+hyperethics L3, and the user-declared architecture (2026-10-22) moves the
+declaration here. Hyperethics keeps the axiom that *names* a kind --
+`ax-thought-is-areal`, which says a thought's reality is an areality -- because
+that axiom is about thought, and thought is hyperethics' subject. What moves is
+the taxonomy itself.
+
+The move is a citation and not an import. Hyperethics declares
+`dependencies = []` and imports no field, so it cannot import this one; it
+cites this module by name and by the kind names it declares. That is the same
+discipline hyperlogic uses to cite hypermath.
 """
 
 from dataclasses import dataclass

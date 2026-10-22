@@ -106,13 +106,12 @@ grid". Nothing here assumes uniqueness.
    contain a sempiternality (09-29), or do both hold at different levels?
 3. Which field owns sempiternality and universempiternality: this one or
    Hyperstructure?
-4. Should the kind declarations stay in hyperethics L3, with this field
-   citing them, or move here? Hyperethics imports no other field: its
-   README lists no dependencies, and L3's header sends any borrowing of
-   another field's subject to metamathethicology. So a move also takes
-   `ax-thought-is-areal` out of hyperethics, because that axiom names the
-   kind `areality`. It would become a transport between the two fields,
-   placed in metamathethicology.
+4. **ANSWERED 2026-10-22.** The kind declarations move here; this field is
+   canonical. Hyperethics keeps `ax-thought-is-areal`, because that axiom is
+   about thought rather than about the taxonomy, and it cites this field for
+   the kind names. No transport through metamathethicology is needed: the
+   axiom does not restate the taxonomy, it names one kind of it, and a
+   citation is enough. Hyperethics still imports no field.
 5. Does "realities are that which are observable" replace, or sharpen,
    Hyperstratum's situated slice?
 6. Is a superposition reading of surreality the same kind as the dream
