@@ -16,15 +16,34 @@
     "classes_of",
     "containers_of",
     "members_of",
-    "well_founded"
+    "well_founded",
+    "CONTROL_ORDER",
+    "control_position",
+    "control_prerequisites",
+    "controlled_before",
+    "order_is_declared",
+    "Counterpart",
+    "KINDS_WITH_ATEMPORAL_COUNTERPART",
+    "SIMULABLE_IN_AREALITY",
+    "OBTAINABLE_FROM_PREALITY",
+    "areality_can_simulate",
+    "atemporal_of",
+    "temporal_of",
+    "counterpart_law_violations",
+    "ATEMPORAL_ENCOMPASSES_TEMPORAL",
+    "atemporal_encompasses",
+    "simulable_in_areality"
   ],
-  "scope": "What a reality is and which kinds of reality are declared: an open, unranked kind list, presentations of those kinds, and classification kept separate from containment.",
+  "scope": "What a reality is and which kinds of reality are declared: an open kind list in the owner's control order, presentations of those kinds, and classification kept separate from containment.",
   "exclusions": [
-    "No kind is ranked, ordered, or treated as more real than another.",
+    "No kind is treated as more real than another; the control order is a prerequisite of reaching a layer, not a degree of reality.",
     "No kind name is aliased to another; 'reality' is not silently 'base-reality'.",
-    "Whether sempiternality contains base-reality or a base-reality contains a sempiternality is not decided.",
+    "Whether a sempiternity contains base-reality or a base-reality contains a sempiternity is not decided.",
     "Observability belongs to Hyperspace and order to Hypertime; neither is defined here.",
-    "No physical, cosmological, or simulation claim is established."
+    "No physical, cosmological, or simulation claim is established.",
+    "The owner's control order (2026-10-05) is encoded as CONTROL_ORDER; whether oreality is around or within hypergeometric reality, and the direction of the inherits/supports arrows, are open.",
+    "Counterparts are a third relation, never read as is-a or is-in; the counterpart cells the owner has not stated (temporal preality; hypergeometric reality and oreality) are not filled.",
+    "No physical, anchoring, or bubble claim is established; the cat-map toy checks a finite computation only."
   ],
   "verifier_status": "NOT_CHECKED"
 }
