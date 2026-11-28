@@ -1,6 +1,6 @@
 # Hyperreality: what a reality is, and which kinds there are
 
-**Status, 2026-09-29; sections on reality classes, naming, time sense, counterparts, order and anchoring added 2026-10-05.** [FRAME] Hyperreality studies what a reality is and
+**Status, 2026-09-29; sections on reality classes, naming, time sense, counterparts, order and anchoring added 2026-10-05; band reading added 2026-11-16.** [FRAME] Hyperreality studies what a reality is and
 which kinds of reality there are. Tyler Roost has declared a taxonomy of
 reality kinds, ordered by control from the bottom: base-reality, surreality,
 areality, preality, hypergeometric reality, oreality, sempiternity, universempiternity (2026-10-05),
@@ -31,7 +31,7 @@ It cites and does not restate:
 | General relation types (is-a, is-in, composition as structure) | Hyperstructure |
 | Mechanisms and dynamics that move between realities | Hypermechanics; Hyperdynamics |
 | A thought's reality being areality; Realm as creation's ground | [Hyperethics](https://github.com/TimeLordRaps/hyperethics) L3 and L0 |
-| Oreality × hyperprobability (a transport between two fields) | [Metamathethicology](https://github.com/TimeLordRaps/metamathethicology/tree/846ce08de66f452d3942eea3d5aedbd8a03bbf47) |
+| Oreality × hyperprobability (a transport between two fields) | [Metamathethicology](https://github.com/TimeLordRaps/metamathethicology/tree/846ce08de66f452d3942eea3d5aedbd8a03bbf47) (pin not found in any local ref, 2026-11-16; see PROVENANCE) |
 
 ## Kinds
 
@@ -158,6 +158,38 @@ These facts concern the toy. They do not show that any physical system behaves t
 
 [OPEN] Naming. Tyler's statement calls the anchored enclosure "the sempiternality" and what is accessed inside it "sempiternity". That differs from the convention above. One reading fits both, the enclosure against its interior; it is the assistant's reading and unconfirmed (HR-018). The convention stands until he confirms.
 
+## Bands: a licence-labelled reading (2026-11-16)
+
+[FRAME] Licence BAND-1, for this section only. Tyler's remark that the dimensions of reality are "apparently waves" is read as follows: the stage signal of a contained universe is a signal on the ordinal stage axis, and each kind of reality is a band of that signal. The licence is the assistant's reading, not a statement by Tyler, and nothing here is established. It is withdrawn if Tyler rules that the kinds are not bands, or if a finite witness contradicts the mapping below. Whether to keep it is Q16 (HR-025).
+
+[FRAME] Reproduced 2026-11-16 (REPRODUCED). Source: hyperprobability `366708e`, on the branch `feat/hyperprobability-0.1`, which was local and not pushed on 2026-11-16 and was pushed on 2026-11-28. Probe: `examples/wave_probe.py`, which needs `ordinatics/src` on the path. The run used an export of that commit and exited 0 with 142 lines. The SPEC anchors at that commit are Prop 2.4 (stabilization) PROVED, Prop 2.5 (limit laws) PROVED, Def 3.1 (period is the gcd of cycle lengths) and Prop 2.7 KNOWN for (a) and (b), PROVED for (c) and (d).
+
+| Universe | Behaviour at finite stages | Peak deviation from in_uni (probe's \|d-dc\|) | H(event) | P(never) |
+|---|---|---|---|---|
+| clock | period 2 at every finite stage | 0.5 | 1 | 0 |
+| swap | fixed at `a` for stages 0 to 5; the law jumps at limit stages | 1.0 | ω² | 0 |
+| coin | fixed law (½, ½) at every stage | 0 | ω | 0 |
+| dead end | fixed at `a`; the event is never reached | 0 | ∞ | 1 |
+
+H(event) is read as the first stage by which the event has occurred with probability one. That reading fits all four printed values; the probe's own definition was not re-derived here. The loop (H = ω, peak 1.0) and fork (H = ω + 2, peak 1.0) universes are in the same output and are not tabled.
+
+[FRAME] Mapping, under BAND-1 only:
+
+- Temporal: content at finite stages, which may repeat (clock).
+- Limit-only: content that appears only at limit stages and the whole after them (swap). This is offered as an analogy to the owner's atemporal counterpart, not as its representation. His atemporal sense runs both ways, and the probe's stage order runs forward only (HR-025).
+
+[FRAME] Non-claims:
+
+- The section does not establish that any kind of reality is a spectral band, or that the kinds form a frequency spectrum.
+- A band index is an ordinal level on the stage axis. It is not a spatial direction, so no spatial reading of "dimension" is used.
+- The kinds have a control order (`CONTROL_ORDER`, HR-017) and no degree of reality. The band reading does not rank them.
+- The probe universes are finite toy structures, not physics. The swap universe is not an instance of nulltime or of any axiom about consciousness.
+- Prop 2.7(a), that in_uni is the Cesàro limit, is KNOWN in the SPEC, not PROVED. The table relies on the probe's printed values, not on that proposition.
+- The section does not decide HR-017 (order) or HR-024 (sectors or entanglement).
+- The section does not depend on the cited hyperphysics and hyperlogic analyses, which do not resolve (see PROVENANCE, Citations that do not resolve).
+
+Reproduce: run `git archive --output=<tar> 366708e` in a hyperprobability checkout, extract the tar, then run `python examples/wave_probe.py` with `PYTHONPATH` set to the export's `src` and to the `src` directory of an ordinatics checkout. The output is not stored in this repository.
+
 ## Multiplicity
 
 [FORM] Any number of presentations of one kind are allowed, so several
@@ -208,5 +240,6 @@ grid". Nothing here assumes uniqueness.
 13. Is the owner's mapping to reality classes classification only, or is there an order between kinds? What is the order, and is it on kinds or on realities?
 14. Is the anchored enclosure "the sempiternality" and its interior "sempiternity", or is that a different use of the words?
 15. Does "universempiternality" name the property of a universempiternity, and is the temporal sense of universempiternity unbounded?
+16. Is the band reading (BAND-1, section "Bands") kept as a licence, or retracted?
 
-HR-001 to HR-010 are Q1 to Q10 in [TECHNICAL_DEBT.md](TECHNICAL_DEBT.md); Q11 to Q15 are tracked as HR-013 to HR-018, and each row names its question.
+HR-001 to HR-010 are Q1 to Q10 in [TECHNICAL_DEBT.md](TECHNICAL_DEBT.md); Q11 to Q15 are tracked as HR-013 to HR-018, Q16 as HR-025, and each row names its question.
